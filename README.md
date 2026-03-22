@@ -70,3 +70,8 @@ The full implementation is available in the original team repository linked abov
 
 **Hatem Chehade**
 Computer Science Student @ University of Calgary
+
+## 📸 Demo of the chat flitering system
+
+<img width="329" height="452" alt="{6C4235F7-15C0-48A7-8A20-7D68387647B3}" src="https://github.com/user-attachments/assets/781e06dc-b9d1-43b3-a76a-7eb14b4d2d5f" />
+<img width="326" height="455" alt="{EDA4D444-1EB3-46FE-B981-2387ED44F847}" src="https://github.com/user-attachments/assets/3c89bc0e-7b21-45f6-b882-8e0235d803ab" />
